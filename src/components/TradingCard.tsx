@@ -91,7 +91,7 @@ export function TradingCard({
                 )}
               </div>
               <div className="trading-card-back-logo">
-                <img src="/images/GroveCityLogo.png" alt="Grove City College" />
+                <img src="/images/GroveCityLogo.webp" alt="Grove City College" />
               </div>
             </header>
 

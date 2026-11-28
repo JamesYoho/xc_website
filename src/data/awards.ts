@@ -29,7 +29,7 @@ export const AWARDS: Award[] = [
     slug: "wolverine",
     title: "Wolverine Award",
     description:
-      "Honoring athletes who exemplify character, faith, leadership, and selfless dedication to the team.",
+      "Honoring athletes who exemplify character, faith, leadership, and dedication to the team.",
     accentColor: "#C8102E",
     bgImage: "/images/Wolverine.jpg",
     finalists: {
@@ -297,7 +297,7 @@ export const AWARDS: Award[] = [
     slug: "mvp",
     title: "Most Valuable Runner",
     description:
-      "Awarded to the top competitive performers leading the Wolverines through championship season.",
+      "Awarded to the top overall performer from each team.",
     accentColor: "#8592A6",
     finalists: {
       women: [

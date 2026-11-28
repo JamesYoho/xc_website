@@ -29,9 +29,6 @@ export function AwardPage() {
       <header className="award-header">
         <h1 className="award-page-title">{award.title}</h1>
         <p className="award-page-description">{award.description}</p>
-        <p className="award-page-hint">
-          Tap or click any card to flip for stats and highlights
-        </p>
       </header>
 
       <section className="division-section" aria-labelledby="women-heading">
