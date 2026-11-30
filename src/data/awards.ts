@@ -46,6 +46,7 @@ export const AWARDS: Award[] = [
             { label: "PACs", value: "37th/36th" },
             { label: "Region", value: "95th/102th" },
           ],
+          highlights: ["Regional Team"]
         },
         {
           id: "wolverine-w-alayna",
@@ -119,7 +120,7 @@ export const AWARDS: Award[] = [
             { label: "PACs", value: "16th" },
             { label: "Region", value: "88th" },
           ],
-          highlights: ["Team Captain", "All PAC - Honorable Mention"]
+          highlights: ["Team Captain", "All PAC - Honorable Mention", "Regional Team"]
         },
       ],
     },
@@ -186,8 +187,9 @@ export const AWARDS: Award[] = [
             { label: "8K", value: "29:01.1 → 26:45.4" },
             { label: "5K", value: "16:28.6 → 15:55.4" },
             { label: "PACs", value: "24th → 18th" },
+            {label: "Region", value: "78th" }
           ],
-          highlights: ["Team Chaplain"],
+          highlights: ["Team Chaplain", "Regional Team"],
         },
         {
           id: "mi-m-isaiah-weindelmayer",
