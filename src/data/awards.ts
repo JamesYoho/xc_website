@@ -39,7 +39,7 @@ export const AWARDS: Award[] = [
           name: "Erika and Abigail",
           classYear: "Sophomore/Junior",
           photoUrl: "/images/ErikaAbigail.webp",
-          bio: "Nominated as a pair, Abigail and Erika continually stepped up throughout the season to finish as the final scorers for the team, leading the team to succes through the regular and post season. They’ve worked hard and have been a positiveinfluence on the rest of the women with their positive personalities and desire to compete at a high level.",
+          bio: "Abigail and Erika continually stepped up throughout the season to finish as the final scorers for the team, leading the team to succes through the regular and post season. They’ve worked hard and have been a positive influence on the rest of the women with their positive personalities and desire to compete at a high level.",
           stats: [
             { label: "6K PR", value: "24:19.0/24:27.6" },
             { label: "5K PR", value: "19:42.2" },
@@ -152,7 +152,6 @@ export const AWARDS: Award[] = [
           classYear: "Sophomore",
           photoUrl: "/images/Emily.webp",
           stats: [{ label: "5K", value: "23:51.6 → 21:15.5" }],
-          highlights: ["First year competing"],
         },
         {
           id: "mi-w-lily-lawson",
